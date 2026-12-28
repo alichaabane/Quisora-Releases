@@ -1,5 +1,11 @@
 # Quisora changelog
 
+## 1.0.0+22 — Unreleased
+
+- Refresh a connected Codex account to check for subscription changes, including Pro Lite and Pro Max. Plan badges distinguish saved information and flag conflicting reports.
+- Five-hour and weekly quotas now use the main Codex bucket. Separate model allowances stay separate. A weekly-only response keeps the account connected and explains the missing window.
+- The tray shows individual reset countdowns. Usage Forecasts keeps historical readings separate from current availability.
+
 ## 1.0.0+21 — 2026-11-04
 
 Account-scoped Usage Forecasts for Codex, DeepSeek, GitHub Copilot and Gemini, with measured history, conservative projection gates and honest unavailable states.
